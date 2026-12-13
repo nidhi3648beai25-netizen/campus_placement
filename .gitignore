@@ -1,0 +1,7 @@
+*.class
+out/
+bin/
+.env
+config.properties
+config.properties
+lib/*.jar
