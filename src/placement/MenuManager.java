@@ -82,10 +82,6 @@ public class MenuManager {
 
         boolean running = true;
 
-        System.out.println("\n========================================");
-        System.out.println("     CAMPUS PLACEMENT PORTAL");
-        System.out.println("========================================");
-
         while (running) {
 
             System.out.println("\n========== MAIN MENU ==========");
